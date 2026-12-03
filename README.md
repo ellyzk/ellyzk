@@ -29,17 +29,6 @@ Estudando, desenvolvendo projetos e construindo minha jornada na tecnologia.
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
----
-
-### Estatísticas
-
-<div align="center">
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ellyzk&show_icons=true&theme=dracula&hide_border=true&title_color=ffb6c1&icon_color=ffb6c1&locale=pt-br" />
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ellyzk&layout=compact&theme=dracula&hide_border=true&title_color=ffb6c1&locale=pt-br" />
-
-</div>
 
 ---
 
